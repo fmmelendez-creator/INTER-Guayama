@@ -1,0 +1,30 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_F16C9DAF_E989_E01E_41D3_CE4C2D2C3895.label = 1 Entrada Principal 
+panorama_F149BED9_E989_2002_41C5_1E63B29687B1.label = 2 Sala Lectura_Referencia
+panorama_FE67F790_E989_6002_41D6_12CC336127F0.label = 3 Sala Palesiana 
+panorama_FE676FC5_E989_6002_41CB_A7D9962623E5.label = 4 Sala Circulación 
+panorama_FE6CF8F6_E989_600E_41E2_71C59417C98A.label = 4 Sala Investigación Educativa
+panorama_FE6C61D8_E989_2002_41DC_9D7F018B3B10.label = 5 Sala Revistas 
+
+## Skin
+
+### Image
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_en.jpg
+
+### Label
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83.text = Centro de Acceso a la Información y Tecnología 
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8.text = Universitaria, Guayama 
+
+### Multiline Text
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = INTER Guayama
